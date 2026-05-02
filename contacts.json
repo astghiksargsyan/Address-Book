@@ -1,0 +1,21 @@
+[
+    {
+        "name": "Ani",
+        "phone": "4545457",
+        "email": "ani@ani.com",
+        "address": "test",
+        "tags": [
+            "Work"
+        ]
+    },
+    {
+        "name": "Vardan",
+        "phone": "4545475",
+        "email": "vardan@vardan.com",
+        "address": "test",
+        "tags": [
+            "Work",
+            "Family"
+        ]
+    }
+]
