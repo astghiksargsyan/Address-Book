@@ -4,6 +4,7 @@ import argparse
 
 parser = argparse.ArgumentParser()
 parser.add_argument("-f", "--file_name", required = True, help="Enter a file name")
+
 args = parser.parse_args()
 FILE = args.file_name
 
@@ -49,7 +50,18 @@ def add_contact(contact_book):
     contact_book.append(single_contact)
     save_to_json(contact_book)
 def save_report(contact):
-    with open("report.txt", "a") as f:
+    # Do I need to repeat this line inside the function?
+    # I'm not sure how to implement this.
+    # What I want:
+    # When the user searches for a contact, I want them to optionally enter a report file name (e.g., report.txt)
+    # so the result can be saved.
+    # For example:
+    # If I choose option 2 (Search contact), it should ask for the contact name,and I should add -r report.txt
+    parser = argparse.ArgumentParser()
+    parser.add_argument("-r", "--report_file_name", required = True, help="Enter a file name")
+    args = parser.parse_args()
+    REPORT = args.report_file_name
+    with open(REPORT, "a") as f:
         f.write(str(contact))
 #Search by name (case-insensitive)
 def search_contact(contact_book):
